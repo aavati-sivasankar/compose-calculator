@@ -41,25 +41,6 @@ MathJS Public API
 - Maintainable codebase
 - Industry-standard architecture
 
----
-
-## 📂 Project Structure
-
-com.sankar.samplees
-│
-├── data/
-│ ├── model/
-│ ├── remote/
-│ └── repository/
-│
-├── viewmodel/
-│
-├── ui/
-│ ├── screen/
-│ └── theme/
-│
-└── MainActivity.kt
-
 
 ---
 
